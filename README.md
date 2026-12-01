@@ -81,7 +81,7 @@
 - `case001_SHAP_contribution_change.png`: Case 1 (`http://attys.yolasite.com/`) SHAP 기여도 변화 (논문 그림 5(a))
 - `case002_SHAP_contribution_change.png`: Case 2 (`chserviceemployeedesk.moonfruit.com`) SHAP 기여도 변화 (논문 그림 5(b))
 - `case003_SHAP_contribution_change.png`: Case 3 (`http://tny.im/a6p~`) SHAP 기여도 변화 (논문 그림 5(c))
-- *[학회 발표자료 PDF 파일 수정 완료 후 업로드하겠습니다!]*
+- `발표자료.pdf`: 학회 발표자료
 
 ---
 
